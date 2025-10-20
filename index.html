@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ambiente novo - Móveis Planejados</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="header-container">
+      <div class="logo-title-container">
+        <img src="WhatsApp Image 2025-09-26 at 23.40.16.jpeg" alt="Ambiente novo" class="logo" />
+        <h1>Ambiente novo - Móveis sob medida</h1>
+      </div>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu"><span></span></button>
+
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li><a href="#contato">Orçamento Online</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="container section">
+    <h2>Sobre a Ambiente novo</h2>
+    <p>Somos especialistas em móveis planejados sob medida, há mais de 5 anos no mercado, oferecendo qualidade, design moderno e atendimento personalizado para Florianópolis e região.</p>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos" class="container section">
+    <h2>Nossos Serviços</h2>
+    <ul class="servicos-lista">
+      <li>Móveis planejados para cozinha, quarto, escritório etc.</li>
+      <li>Especialistas em detalhes</li>
+      <li>Organização na montagem dos seus móveis</li>
+      <li>Consultoria e projeto personalizado</li>
+    </ul>
+  </section>
+
+  <!-- GALERIA -->
+  <section id="galeria" class="container section">
+    <h2>Galeria de Trabalhos</h2>
+    <div class="gallery">
+      <img src="WhatsApp Image 2025-09-01 at 20.54.26.jpeg" alt="Projeto de cozinha planejada" />
+      <img src="WhatsApp Image 2025-09-01 at 20.54.29.jpeg" alt="Projeto de quarto com armário sob medida" />
+      <img src="WhatsApp Image 2025-09-15 at 09.57.53 (26).jpeg" alt="Detalhes de móveis personalizados" />
+      <img src="WhatsApp Image 2025-09-24 at 12.14.38.jpeg" alt="Ambiente com móveis planejados" />
+      <img src="WhatsApp Image 2025-10-01 at 21.35.31.jpeg" alt="Móveis com acabamento em MDF" />
+      <img src="WhatsApp Image 2025-09-15 at 09.57.57.jpeg" alt="Armário sob medida em instalação" />
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="container section">
+    <h2>Orçamento Online</h2>
+    <p>Preencha o formulário abaixo para solicitar seu orçamento sem compromisso. Entraremos em contato via WhatsApp o mais breve possível.</p>
+
+    <form id="form-orcamento">
+      <label for="nome">Nome Completo</label>
+      <input type="text" id="nome" name="nome" required placeholder="Seu nome" />
+
+      <label for="telefone">Telefone / WhatsApp</label>
+      <input type="tel" id="telefone" name="telefone" required placeholder="(48) 9xxxx-xxxx" inputmode="numeric" maxlength="15" />
+
+      <label for="servico">Tipo de Serviço</label>
+      <select id="servico" name="servico" required>
+        <option value="">Selecione</option>
+        <option value="Móveis Planejados">Móveis Planejados</option>
+        <option value="Reforma de Móveis">Reforma de Móveis</option>
+        <option value="Instalação de Portas e Rodapés">Instalação de Portas e Rodapés</option>
+        <option value="Consultoria e Projeto">Consultoria e Projeto</option>
+      </select>
+
+      <label for="mensagem">Mensagem / Detalhes</label>
+      <textarea id="mensagem" name="mensagem" rows="4" placeholder="Descreva seu projeto ou dúvidas"></textarea>
+
+      <button type="button" id="enviarWhatsApp">Enviar pelo WhatsApp</button>
+    </form>
+
+    <a href="https://wa.me/5548984438177" target="_blank" class="whatsapp-float" aria-label="WhatsApp VH Móveis Planejados">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+    </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 VH Móveis Planejados - Florianópolis - SC</p>
+  </footer>
+</body>
+</html>
